@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing System (8pt Grid) -->
+    <dimen name="spacing_xs">8dp</dimen>
+    <dimen name="spacing_s">12dp</dimen>
+    <dimen name="spacing_m">16dp</dimen>
+    <dimen name="spacing_l">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Border Radius -->
+    <dimen name="radius_card">16dp</dimen>
+    <dimen name="radius_button">12dp</dimen>
+    <dimen name="radius_badge">999dp</dimen>
+
+    <!-- Component Sizes -->
+    <dimen name="button_height">44dp</dimen>
+    <dimen name="progress_bar_height">6dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="badge_padding_horizontal">12dp</dimen>
+    <dimen name="badge_padding_vertical">6dp</dimen>
+
+    <!-- Typography Sizes -->
+    <dimen name="text_screen_title">22sp</dimen>
+    <dimen name="text_section_header">18sp</dimen>
+    <dimen name="text_card_title">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_meta">12sp</dimen>
+    <dimen name="text_button">14sp</dimen>
+    <dimen name="text_badge">11sp</dimen>
+</resources>

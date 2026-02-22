@@ -1,0 +1,57 @@
+{
+  "colors": {
+    "primary_dark": "#0C2A3A",
+    "primary_accent": "#F6A23A",
+    "secondary_accent": "#F28C28",
+    "background_light": "#F7F8FA",
+    "card_background": "#FFFFFF",
+    "divider": "#E6E8EC",
+    "text_primary": "#1C1F24",
+    "text_secondary": "#8A8F98",
+    "status_active": "#27AE60",
+    "status_attention": "#F6A23A",
+    "status_stopped": "#8A8F98"
+  },
+  "typography": {
+    "font_family": "Inter",
+    "screen_title": {
+      "size": 22,
+      "weight": 600
+    },
+    "section_header": {
+      "size": 18,
+      "weight": 600
+    },
+    "card_title": {
+      "size": 16,
+      "weight": 600
+    },
+    "body": {
+      "size": 14,
+      "weight": 400
+    },
+    "meta": {
+      "size": 12,
+      "weight": 500
+    },
+    "button": {
+      "size": 14,
+      "weight": 600
+    }
+  },
+  "spacing": {
+    "xs": 8,
+    "s": 12,
+    "m": 16,
+    "l": 24,
+    "xl": 32
+  },
+  "radius": {
+    "card": 16,
+    "button": 12,
+    "badge": 999
+  },
+  "shadow": {
+    "card": "0px 8px 20px rgba(0,0,0,0.08)"
+  }
+}

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <!-- No REQUEST_INSTALL_PACKAGES: we do not install APKs -->
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".core.DualSpaceApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DualSpace"
+        tools:targetApi="31">
+        
+        <activity
+            android:name=".presentation.ui.splash.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DualSpace.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.intro.IntroActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.permissions.PermissionsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.home.HomeActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DualSpace">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="dualspace" android:host="instances" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.addclone.AddCloneActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.paywall.PaywallActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.lock.LockActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.lock.SetPinActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.privacy.PrivacyActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.instances.InstancesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <activity
+            android:name=".presentation.ui.error.ErrorActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DualSpace">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="dualspace"
+                    android:host="error" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".presentation.ui.settings.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DualSpace" />
+
+        <service
+            android:name=".core.runtime.InstanceForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Dual Space runs an app instance in the foreground; user is actively using the cloned app." />
+        </service>
+
+        <receiver
+            android:name=".core.receiver.PackageReplacedReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

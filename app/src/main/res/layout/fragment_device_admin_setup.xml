@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardSetup"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_m"
+        app:cardCornerRadius="@dimen/radius_card"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/card_background"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_percent="0.9">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_xl"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@android:drawable/ic_lock_lock"
+                app:tint="@color/primary_accent"
+                android:layout_marginBottom="@dimen/spacing_l" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enable Device Admin"
+                android:textAppearance="@style/TextAppearance.DualSpace.CardTitle"
+                android:textColor="@color/text_primary"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/spacing_s" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dual Space needs Device Admin permission to create work profiles for app cloning."
+                android:textAppearance="@style/TextAppearance.DualSpace.Body"
+                android:textColor="@color/text_secondary"
+                android:gravity="center"
+                android:layout_marginBottom="@dimen/spacing_l" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonEnableAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:text="Enable Device Admin"
+                android:textAppearance="@style/TextAppearance.DualSpace.Button"
+                app:cornerRadius="@dimen/radius_button"
+                app:backgroundTint="@color/primary_accent"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

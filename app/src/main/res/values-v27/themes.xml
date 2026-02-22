@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DualSpace" parent="Theme.DualSpace.Base">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.DualSpace.Splash" parent="Theme.DualSpace.Splash.Base">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

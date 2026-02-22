@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DualSpace.Base" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">#F6A23A</item>
+        <item name="colorPrimaryVariant">#F28C28</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F28C28</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnBackground">#1C1F24</item>
+        <item name="colorOnSurface">#1C1F24</item>
+        <item name="android:statusBarColor">#0C2A3A</item>
+        <item name="android:navigationBarColor">#0C2A3A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.DualSpace" parent="Theme.DualSpace.Base" />
+
+    <style name="Theme.DualSpace.Splash.Base" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#0C2A3A</item>
+        <item name="android:statusBarColor">#0C2A3A</item>
+        <item name="android:navigationBarColor">#0C2A3A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.DualSpace.Splash" parent="Theme.DualSpace.Splash.Base" />
+
+    <style name="ThemeOverlay.DualSpace.Toolbar" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#E0E0E0</item>
+    </style>
+</resources>

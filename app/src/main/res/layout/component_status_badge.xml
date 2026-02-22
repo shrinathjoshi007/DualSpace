@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/badge_text"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/badge_padding_horizontal"
+    android:paddingVertical="@dimen/badge_padding_vertical"
+    android:textSize="@dimen/text_badge"
+    android:textStyle="bold"
+    android:textAllCaps="true"
+    android:textColor="@color/white"
+    android:background="@drawable/bg_status_badge"
+    android:fontFamily="sans-serif-medium"/>
